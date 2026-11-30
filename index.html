@@ -615,14 +615,26 @@ html[data-wf-theme=light] .cta-p h2 em{background:linear-gradient(135deg,#7a4e04
 @media(max-width:900px){
 .h-in{gap:0;justify-items:center;text-align:center}
 .h-copy{display:contents}
-.h-rate{margin-bottom:34px}
-.h-photo{order:1;margin-bottom:38px}
+.h-rate{margin-bottom:70px}
+.h-photo{order:1;margin-bottom:76px}
 .h-cta{order:2;justify-content:center}
 .h-in>.h-copy>h1{width:100%}
 }
 @media(max-width:860px){
 .ab-t .b{display:flex;width:fit-content;margin-left:auto;margin-right:auto}
 }
+
+/* badges du hero : sur les extrémités (haut et bas), pas sur l'image */
+.h-chip1{left:-30px;bottom:-42px}
+.h-chip2{right:-30px;top:-42px}
+@media(max-width:900px){.h-chip1{left:-8px;bottom:-42px}.h-chip2{right:-8px;top:-42px}}
+
+/* initiales des avis lisibles en thème clair */
+.who .av{color:#fff}
+
+/* bouton « Ma cible » : en bas de section sur mobile */
+.ci-bt{display:none}
+@media(max-width:860px){.ci-l>.b{display:none}.ci-bt{display:block;text-align:center;margin-top:36px}}
 </style>
 </head>
 <body>
@@ -715,7 +727,7 @@ html[data-wf-theme=light] .cta-p h2 em{background:linear-gradient(135deg,#7a4e04
 </div></section>
 
 <section class="sec s2 ci" id="cible"><div class="w"><div class="ci-g"><div class="ci-l"><span class="ch">Ma cible</span><h2>Pour qui je travaille.</h2><p>Cochez ce qui vous ressemble. Si vous vous reconnaissez dans un seul de ces points, nous devrions parler.</p><div class="ci-k"><div class="ci-rg"><svg viewBox="0 0 80 80" aria-hidden="true"><circle class="ci-t" cx="40" cy="40" r="34"/><circle class="ci-p" cx="40" cy="40" r="34"/></svg><div class="ci-n"><strong id="ci-n">0</strong><span>/ 6</span></div></div><p class="ci-m" id="ci-m" aria-live="polite">Cochez ce qui vous ressemble.</p></div><a class="b bp" href="#contact">Discutons de mon projet <span class="mi" aria-hidden="true">arrow_forward</span></a></div><div class="ci-r"><label class="ci-row rvl" style="--d:.00s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">trending_down</span><span class="ci-tx">Vous avez une offre de qualité mais votre page ne convertit pas comme vous le voudriez.</span></label><label class="ci-row rvl" style="--d:.06s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">new_releases</span><span class="ci-tx">Vous lancez un nouveau produit et avez besoin d’un funnel incassable dès le premier jour.</span></label><label class="ci-row rvl" style="--d:.12s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">credit_card_off</span><span class="ci-tx">Vos prospects sont qualifiés, mais ils abandonnent au moment clé de la carte bancaire.</span></label><label class="ci-row rvl" style="--d:.18s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">palette</span><span class="ci-tx">Vous en avez assez des designs d’amateurs et cherchez une esthétique premium.</span></label><label class="ci-row rvl" style="--d:.24s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">diamond</span><span class="ci-tx">Vous vendez du high ticket et devez rassurer immédiatement vos futurs clients.</span></label><label class="ci-row rvl" style="--d:.30s"><input type="checkbox"><span class="ci-b" aria-hidden="true"><span class="mi">check</span></span><span class="ci-ic mi" aria-hidden="true">handyman</span><span class="ci-tx">Vous voulez arrêter le bricolage technique et déléguer de A à Z.</span></label></div></div>
-<div class="et"><span class="mi" aria-hidden="true">verified_user</span><div><h3>L’éthique avant le profit</h3><p style="margin-top:8px">« Je ne travaille pas sur des projets contraires à l’éthique, des offres mensongères ou des promesses que vous ne pouvez pas tenir. Mon nom est associé à votre page, il en va de ma réputation autant que de la vôtre. »</p><small>Waïd Biaou</small></div></div></div></section>
+<div class="et"><span class="mi" aria-hidden="true">verified_user</span><div><h3>L’éthique avant le profit</h3><p style="margin-top:8px">« Je ne travaille pas sur des projets contraires à l’éthique, des offres mensongères ou des promesses que vous ne pouvez pas tenir. Mon nom est associé à votre page, il en va de ma réputation autant que de la vôtre. »</p><small>Waïd Biaou</small></div></div><div class="ci-bt"><a class="b bp" href="#contact">Discutons de mon projet <span class="mi" aria-hidden="true">arrow_forward</span></a></div></div></section>
 
 <section class="sec s1" id="faq"><div class="w"><div class="hd"><span class="ch">Questions fréquentes</span><h2>Tout ce qu’il faut savoir avant de commencer.</h2></div><div class="fq"><details><summary>Quels services proposez-vous ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>Deux services : la création de tunnels de vente complets, du copywriting à l’automatisation e-mail, et la rédaction de business plans au format exigence bancaire.</p></details><details><summary>Comment se déroule une collaboration ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>En quatre étapes : diagnostic, angle et copywriting, architecture et intégration, puis tests et lancement. Vous savez exactement où en est votre projet à chaque instant.</p></details><details><summary>Sur quels outils construisez-vous les tunnels ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>Principalement Systeme.io et ClickFunnels, avec un travail de développement sur mesure, du copywriting en français, de l’automatisation e-mail et du suivi analytique.</p></details><details><summary>Un business plan convient-il à une demande de financement ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>Oui, c’est son objectif. Le dossier comprend une modélisation sur 3 à 5 ans, une étude de marché, un résumé exécutif et un format prêt à présenter à une banque ou à un investisseur.</p></details><details><summary>Comment passer commande ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>Vous pouvez me contacter via mon profil ComeUp ou directement par e-mail. Je réponds sous 24 heures pour analyser votre projet.</p></details><details><summary>Y a-t-il des projets que vous refusez ?<span class="mi" aria-hidden="true">expand_more</span></summary><p>Oui. Je ne travaille pas sur des projets contraires à l’éthique, des offres mensongères ou des promesses impossibles à tenir.</p></details></div></div></section>
 
@@ -787,6 +799,47 @@ if('IntersectionObserver'in window){new IntersectionObserver(function(es){vis=es
 (function(){var rows=document.querySelectorAll('.ci-row input');if(!rows.length)return;var n=document.getElementById('ci-n'),m=document.getElementById('ci-m'),p=document.querySelector('.ci-p'),C=2*Math.PI*34,tot=rows.length;
 function up(){var c=0;rows.forEach(function(x){if(x.checked)c++});n.textContent=c;p.style.strokeDashoffset=C*(1-c/tot);m.textContent=c===0?'Cochez ce qui vous ressemble.':c===1?'Vous vous reconnaissez dans 1 point. Nous devrions parler.':'Vous vous reconnaissez dans '+c+' points. Nous devrions parler.'}
 rows.forEach(function(x){x.addEventListener('change',up)});up()})();
+</script>
+<script>
+/* feux d'artifice à l'arrivée sur la page */
+(function(){
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+var c=document.createElement('canvas');c.setAttribute('aria-hidden','true');
+c.style.cssText='position:fixed;left:0;top:0;width:100%;height:100%;z-index:55;pointer-events:none';
+document.body.appendChild(c);
+var x=c.getContext('2d'),W,H,D=Math.min(window.devicePixelRatio||1,2);
+function rs(){W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
+rs();addEventListener('resize',rs);
+var dark=[['#ffd873','#e9b44c','#fff3cf'],['#7ea6ff','#4f7be8','#cfe0ff'],['#ff9a6b','#ffb347','#ffe0b2'],['#ffffff','#f6dca0','#e9b44c'],['#5ee0a0','#9af0c4','#e9b44c']];
+var lite=[['#d9a03a','#b87a10','#e9b44c'],['#3f6fe0','#2c52b8','#7ea6ff'],['#e8643a','#f08a24','#ffb347'],['#9a6508','#c88a1a','#d9a03a'],['#1fa56a','#3cc88a','#d9a03a']];
+function pal(){return(document.documentElement.getAttribute('data-wf-theme')==='light'?lite:dark)[Math.random()*5|0]}
+var small=innerWidth<700,R=[],P=[],el=0,last=performance.now(),sched=[];
+function launch(fx){var tx=W*fx,ty=H*(.14+Math.random()*.26),g=.16;
+R.push({x:tx+(Math.random()-.5)*40,y:H+8,vx:(Math.random()-.5)*.8,vy:-Math.sqrt(2*g*(H-ty)),g:g,pal:pal()})}
+function spark(o,vx,vy,col,life,sz,pop){if(P.length<900)P.push({x:o.x,y:o.y,vx:vx,vy:vy,col:col,l:1,d:life,s:sz,pop:pop})}
+function boom(o){var n=small?60:90,t=Math.random(),pl=o.pal,i,a,v;
+for(i=0;i<n;i++){a=Math.PI*2*i/n+(Math.random()-.5)*.2;
+v=t<.35?4.2+Math.random()*.5:1+Math.random()*5.2;
+spark(o,Math.cos(a)*v,Math.sin(a)*v,pl[Math.random()*3|0],.008+Math.random()*.012,1.4+Math.random()*1.4,t>.8&&Math.random()<.18)}}
+function pop(o){for(var i=0;i<4;i++){var a=Math.random()*6.28,v=1+Math.random()*2;spark(o,Math.cos(a)*v,Math.sin(a)*v,'#fff3cf',.06,1.2,false)}}
+var t0=380;
+[.2,.5,.8].forEach(function(f,i){sched.push({t:t0+i*190,f:f})});
+for(var k=0;k<8;k++){sched.push({t:1500+k*520+Math.random()*180,f:.1+Math.random()*.8})}
+[.15,.32,.5,.68,.85].forEach(function(f,i){sched.push({t:5900+i*140,f:f})});
+function loop(now){var dt=Math.min(now-last,33);last=now;el+=dt;var f=dt/16.67,i,o;
+while(sched.length&&sched[0].t<=el){launch(sched.shift().f)}
+x.globalCompositeOperation='destination-out';x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,W,H);x.globalCompositeOperation='source-over';
+for(i=R.length-1;i>=0;i--){o=R[i];o.x+=o.vx*f;o.y+=o.vy*f;o.vy+=o.g*f;
+spark(o,(Math.random()-.5)*.6,Math.random()*1.2,'#ffd873',.045,1.2,false);
+x.fillStyle='#ffe9a8';x.beginPath();x.arc(o.x,o.y,2,0,6.283);x.fill();
+if(o.vy>-1.4){boom(o);R.splice(i,1)}}
+for(i=P.length-1;i>=0;i--){o=P[i];o.vx*=Math.pow(.985,f);o.vy=o.vy*Math.pow(.985,f)+.05*f;o.x+=o.vx*f;o.y+=o.vy*f;o.l-=o.d*f;
+if(o.l<=0){if(o.pop)pop(o);P.splice(i,1);continue}
+x.globalAlpha=Math.min(1,o.l*1.6)*(o.pop?(.6+Math.random()*.4):1);x.fillStyle=o.col;x.beginPath();x.arc(o.x,o.y,o.s*(.5+o.l*.5),0,6.283);x.fill()}
+x.globalAlpha=1;
+if(sched.length||R.length||P.length){requestAnimationFrame(loop)}else{c.remove();removeEventListener('resize',rs)}}
+requestAnimationFrame(function(n){last=n;requestAnimationFrame(loop)});
+})();
 </script>
 </body>
 </html>
