@@ -567,6 +567,62 @@ html[data-wf-theme=light] .tm-v{color:#1a8a5c}
 .cta-n{margin:26px 0 0;color:var(--mut);font-size:.9rem}
 @media(max-width:860px){.cta-p{padding:48px 22px 40px;border-radius:28px}.cta-g{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.cta-d{animation:none}.ci-p,.ci-tx,.ci-row::after{transition:none}}
+
+/* ===== corrections v2 ===== */
+.fg{grid-template-columns:1.4fr 1fr 1fr}
+@media(max-width:860px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}}
+@media(max-width:480px){.fg{grid-template-columns:1fr}}
+
+/* thème clair : toutes les sections */
+html[data-wf-theme=light] #hero,html[data-wf-theme=light] .sw,html[data-wf-theme=light] .bk{--ink:#0a1128;--mut:rgba(10,17,40,.76);--acc:#9a6508;--gl:rgba(255,255,255,.7);--glb:rgba(10,17,40,.14);--card:rgba(255,255,255,.75)}
+/* hero */
+html[data-wf-theme=light] #hero{background:#f4f6fc}
+html[data-wf-theme=light] .h-curtain{background:linear-gradient(180deg,rgba(255,255,255,.55),transparent 28%,transparent 62%,rgba(244,246,252,.9)),repeating-linear-gradient(90deg,#e6ecf9 0,#cfdaf3 34px,#dde5f7 54px,#eef2fb 82px,#e6ecf9 120px)}
+html[data-wf-theme=light] .h-sheen{background:linear-gradient(100deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%)}
+html[data-wf-theme=light] .h-shade{background:linear-gradient(0deg,#f4f6fc 0,transparent 30%),linear-gradient(90deg,rgba(244,246,252,.9) 0,rgba(244,246,252,.7) 38%,rgba(244,246,252,.3) 70%,rgba(244,246,252,.5) 100%)}
+html[data-wf-theme=light] .h-spot{background:radial-gradient(circle,rgba(50,90,200,.18),transparent 66%)}
+html[data-wf-theme=light] .h-l1>span{text-shadow:none}
+html[data-wf-theme=light] .h-l2>span{background:linear-gradient(95deg,#7a4e04,#b87a10 75%);-webkit-background-clip:text;background-clip:text}
+html[data-wf-theme=light] .h-rate i,html[data-wf-theme=light] .h-badge b{color:#b87a10}
+html[data-wf-theme=light] .h-chip{background:rgba(255,255,255,.85);box-shadow:0 18px 40px -16px rgba(10,17,40,.35)}
+html[data-wf-theme=light] .h-stats{background:rgba(255,255,255,.75);box-shadow:0 30px 60px -30px rgba(10,17,40,.3)}
+/* banque */
+html[data-wf-theme=light] .bk{background:radial-gradient(900px 520px at 50% 0,rgba(50,90,200,.14),transparent 72%),linear-gradient(180deg,#f4f6fc,#e8edf8)}
+html[data-wf-theme=light] .bk-bg::after{background:linear-gradient(180deg,rgba(244,246,252,.88),rgba(232,237,248,.72) 50%,rgba(244,246,252,.92))}
+html[data-wf-theme=light] .bk-bg svg{filter:invert(1);opacity:.5}
+html[data-wf-theme=light] .bk-c{background:linear-gradient(155deg,rgba(255,255,255,.95),rgba(255,255,255,.6) 60%);border-color:rgba(10,17,40,.14);box-shadow:0 30px 60px -34px rgba(10,17,40,.35),inset 0 1px 0 rgba(255,255,255,.9)}
+html[data-wf-theme=light] .bk-no{color:rgba(10,17,40,.06)}
+html[data-wf-theme=light] .bk-r{background:rgba(10,17,40,.05);border-color:rgba(10,17,40,.14);color:#7a4e04}
+html[data-wf-theme=light] .bk-q{background:rgba(255,255,255,.75);border-color:rgba(10,17,40,.14)}
+/* contact (.sw) puis singularité (.sg) */
+html[data-wf-theme=light] .sw{background:linear-gradient(135deg,#eef2fb,#e8edf8 62%,#f4f6fc)}
+html[data-wf-theme=light] .sg{background:radial-gradient(900px 520px at 85% 0,rgba(233,180,76,.22),transparent 70%),radial-gradient(800px 480px at 8% 100%,rgba(50,90,200,.14),transparent 70%),linear-gradient(135deg,#eef2fb,#e8edf8 62%,#f4f6fc)}
+html[data-wf-theme=light] .sg-grid{background-image:linear-gradient(rgba(10,17,40,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(10,17,40,.06) 1px,transparent 1px)}
+html[data-wf-theme=light] .sg-o1{background:rgba(50,90,200,.16)}
+html[data-wf-theme=light] .sg-o2{background:rgba(233,180,76,.22)}
+html[data-wf-theme=light] .sg-pill{background:rgba(10,17,40,.05);border-color:rgba(10,17,40,.16)}
+html[data-wf-theme=light] .sg-l li{border-top-color:rgba(10,17,40,.15)}
+html[data-wf-theme=light] .sg-l li:last-child{border-bottom-color:rgba(10,17,40,.15)}
+html[data-wf-theme=light] .sg-gh{-webkit-text-stroke:1px rgba(10,17,40,.14)}
+html[data-wf-theme=light] .sg-li::before{background:rgba(10,17,40,.2)}
+html[data-wf-theme=light] .sg-n{background:linear-gradient(180deg,#c88a1a 10%,rgba(154,101,8,.12) 95%);-webkit-background-clip:text;background-clip:text}
+html[data-wf-theme=light] .sg-row::before{background:linear-gradient(180deg,transparent,rgba(154,101,8,.5) 22%,rgba(154,101,8,.5) 78%,transparent)}
+html[data-wf-theme=light] .cta-p{background:linear-gradient(160deg,rgba(255,255,255,.95),rgba(255,255,255,.55) 55%)}
+html[data-wf-theme=light] .cta-p::after{background-image:linear-gradient(rgba(10,17,40,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,17,40,.05) 1px,transparent 1px)}
+html[data-wf-theme=light] .cta-p h2 em{background:linear-gradient(135deg,#7a4e04,#b87a10 55%,#9a6508);-webkit-background-clip:text;background-clip:text}
+
+/* mobile : boutons du hero juste après la photo, bouton « à propos » centré */
+@media(max-width:900px){
+.h-in{gap:0;justify-items:center;text-align:center}
+.h-copy{display:contents}
+.h-rate{margin-bottom:34px}
+.h-photo{order:1;margin-bottom:38px}
+.h-cta{order:2;justify-content:center}
+.h-in>.h-copy>h1{width:100%}
+}
+@media(max-width:860px){
+.ab-t .b{display:flex;width:fit-content;margin-left:auto;margin-right:auto}
+}
 </style>
 </head>
 <body>
@@ -668,7 +724,6 @@ html[data-wf-theme=light] .tm-v{color:#1a8a5c}
 
 <footer class="ft"><div class="w"><div class="fg"><div><a class="lg" href="#hero">WAÏD BIAOU<i></i></a><p>Expert en création de tunnels de vente haute conversion et rédaction de business plans au format exigence bancaire.</p></div>
 <div><strong>Navigation</strong><a href="#hero">Accueil</a><a href="#expertise">Qui suis-je</a><a href="#services">Mes services</a><a href="#projets">Mes réalisations</a><a href="#avis">Témoignages</a></div>
-<div><strong>Légal</strong><a href="mentions-legales.html">Mentions légales</a><a href="cgv.html">CGV</a><a href="politique-confidentialite.html">Politique de confidentialité</a></div>
 <div><strong>Contact</strong><a href="mailto:waidbiaou@gmail.com">waidbiaou@gmail.com</a><a href="https://comeup.com/fr/@waid-flow" target="_blank" rel="noopener">Profil ComeUp</a></div></div>
 <div class="cp"><span>© 2026 Waïd Biaou. Tous droits réservés.</span><span>Conçu avec rigueur. Optimisé pour convertir.</span></div></div></footer>
 
