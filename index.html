@@ -635,6 +635,12 @@ html[data-wf-theme=light] .cta-p h2 em{background:linear-gradient(135deg,#7a4e04
 /* bouton « Ma cible » : en bas de section sur mobile */
 .ci-bt{display:none}
 @media(max-width:860px){.ci-l>.b{display:none}.ci-bt{display:block;text-align:center;margin-top:36px}}
+
+/* plus aucun balancement horizontal de la page */
+html{overflow-x:hidden;overscroll-behavior-x:none;touch-action:pan-y pinch-zoom}
+body{overflow-x:hidden;overscroll-behavior-x:none;width:100%;position:relative}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+main,footer,section{max-width:100%}
 </style>
 </head>
 <body>
