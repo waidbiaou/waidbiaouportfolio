@@ -651,6 +651,12 @@ main,footer,section{max-width:100%}
 /* thème bleu nuit : 3 sections plus claires (services, avis, FAQ) */
 html:not([data-wf-theme=light]) #services,html:not([data-wf-theme=light]) #avis,html:not([data-wf-theme=light]) #faq{--bg:#eef2fb;--bg2:#e2e9f7;--ink:#0a1128;--mut:rgba(10,17,40,.76);--acc:#9a6508;--gl:rgba(255,255,255,.7);--glb:rgba(10,17,40,.14);--card:rgba(255,255,255,.75);--sp:rgba(233,180,76,.22);color-scheme:light;background:linear-gradient(180deg,#f1f4fc,#e2e9f7)}
 html:not([data-wf-theme=light]) #avis .tm-v{color:#1a8a5c}
+
+/* sections claires en bleu nuit : le texte hérite maintenant de la bonne couleur */
+html:not([data-wf-theme=light]) #services,html:not([data-wf-theme=light]) #avis,html:not([data-wf-theme=light]) #faq{color:#0a1128}
+html:not([data-wf-theme=light]) #services :is(h1,h2,h3,h4,strong,summary,li,.ck li),html:not([data-wf-theme=light]) #avis :is(h1,h2,h3,h4,strong,summary),html:not([data-wf-theme=light]) #faq :is(h1,h2,h3,h4,summary,strong){color:#0a1128}
+html:not([data-wf-theme=light]) #avis .tm-c .tm-q{color:#0a1128}
+html:not([data-wf-theme=light]) #services .bg,html:not([data-wf-theme=light]) #avis .bg,html:not([data-wf-theme=light]) #faq .bg{color:#0a1128}
 </style>
 </head>
 <body>
